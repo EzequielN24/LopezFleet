@@ -1,0 +1,27 @@
+# Secretos y variables de entorno locales
+.env
+.env.*
+!.env.example
+
+# Dependencias y builds de frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Binarios y temporales de Go
+backend/bin/
+backend/tmp/
+*.exe
+*.test
+
+# Configuración y skills locales del asistente
+.agents/
+skills-lock.json
+
+# Logs y archivos de sistema/editor
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
